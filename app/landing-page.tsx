@@ -1,3 +1,9 @@
 function LandingPage(){
-  return null;
+  return (
+    <>
+    <div>
+      Hello World!
+    </div>
+    </>
+    )
 }
