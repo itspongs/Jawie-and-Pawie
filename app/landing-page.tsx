@@ -2,7 +2,7 @@ function LandingPage(){
   return (
     <>
     <div>
-      Hello World!
+      Streak Color Green ey!!!
     </div>
     </>
     )
