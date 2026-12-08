@@ -1,2 +1,12 @@
 @import "tailwindcss";
+@import "./fonts.css";
 
+@theme {
+    --color-primary: #6B1F2E;
+    --color-secondary: #8C2F43;
+    --color-pink: #E8869A;
+    --color-soft-pink: #F8D7DF;
+    --color-main-background: #FBE3E8;
+    --color-body: #3A1A20;
+    --color-khaki: #C9A66B;
+}
