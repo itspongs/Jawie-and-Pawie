@@ -1,0 +1,6 @@
+@theme inline {
+  --font-dm-sans: var(--font-dm-sans);
+  --font-playfair: var(--font-playfair);
+  --font-dancing: var(--font-dancing-script);
+  --font-bricolage: var(--font-bricolage_grotesque);
+}
