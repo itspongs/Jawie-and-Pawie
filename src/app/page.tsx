@@ -4,7 +4,7 @@ import HomePage from "@/src/components/sections/home-page"
 export default function Home() {
   return (
     <>
-    <div>
+    <div className="bg-main-background">
       <HomePage />
     </div>
     </>
