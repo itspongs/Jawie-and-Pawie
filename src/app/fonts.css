@@ -2,5 +2,6 @@
   --font-dm-sans: var(--font-dm-sans);
   --font-playfair: var(--font-playfair);
   --font-dancing: var(--font-dancing-script);
-  --font-bricolage: var(--font-bricolage_grotesque);
+  --font-bricolage: var(--font-bricolage-grotesque);
+  --font-cormorant: var(--font-cormorant-garamond)
 }

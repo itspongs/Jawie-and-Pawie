@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { DM_Sans, Playfair_Display, Dancing_Script, Bricolage_Grotesque } from "next/font/google";
+import { DM_Sans, Playfair_Display, Dancing_Script, Bricolage_Grotesque, Cormorant_Garamond } from "next/font/google";
 import "./globals.css";
 
 const DmSans = DM_Sans({
@@ -22,6 +22,11 @@ const BricolageGrotesque = Bricolage_Grotesque({
   subsets: ["latin"],
 });
 
+const CormorantGaramond = Cormorant_Garamond({
+  variable: "--font-cormorant-garamond",
+  subsets: ["latin"],
+});
+
 
 export const metadata: Metadata = {
   title: "Jawie and Pawie",
@@ -32,7 +37,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${DmSans.variable} ${PlayFairDisplay.variable} ${DancingScript.variable} ${BricolageGrotesque.variable} h-full antialiased`}
+      className={`
+          ${DmSans.variable} 
+          ${PlayFairDisplay.variable} 
+          ${DancingScript.variable} 
+          ${BricolageGrotesque.variable}
+          ${CormorantGaramond.variable}  
+          h-full antialiased
+          `}
     >
       <body className="min-h-full flex flex-col bg-main-background">{children}</body>
     </html>
