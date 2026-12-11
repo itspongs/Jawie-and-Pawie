@@ -3,5 +3,6 @@
   --font-playfair: var(--font-playfair);
   --font-dancing: var(--font-dancing-script);
   --font-bricolage: var(--font-bricolage-grotesque);
-  --font-cormorant: var(--font-cormorant-garamond)
+  --font-cormorant: var(--font-cormorant-garamond);
+  --font-caveat: var(--font-caveat)
 }
