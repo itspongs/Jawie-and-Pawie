@@ -1,13 +1,9 @@
+"use client";
+import { useEffect, useState } from "react";
 import { FaHeart } from "react-icons/fa";
 
+const START_DATE = new Date(2026, 1, 9)
 export default function CounterBanner() {
-
-    const items = [
-        { label: "Years", value: 67 },
-        { label: "Months", value: 67 },
-        { label: "Days", value: 67 }
-    ]
-
     return (
         <>
             <div className="bg-primary">
@@ -16,7 +12,7 @@ export default function CounterBanner() {
                         Journeying Together for over
                     </div>
                     <div className="flex gap-10 pt-10">
-                        <Counter items={items} />
+                        <Counter />
                     </div>
                 </div>
             </div>
@@ -24,14 +20,26 @@ export default function CounterBanner() {
     )
 }
 
-function Counter({ items }:
-    {items:
-        {
-            label: string;
-            value: number
-        }[]
-    }) 
-    {
+function Counter() {
+
+    const [elapsed, setElapsed] = useState<ReturnType<typeof getElapsed> | null>(null)
+
+    useEffect(() => {
+        const update = () => setElapsed(getElapsed(START_DATE, new Date()));
+        update();
+        const id = setInterval(update, 60 * 60 * 1000);
+        return () => clearInterval(id);
+    }, []);
+
+    if (!elapsed) {
+        return null;
+    }
+
+    const items = [
+        { label: "Year", value: elapsed.years },
+        { label: "Months", value: elapsed.months },
+        { label: "Days", value: elapsed.days }
+    ]
     return (
         <>
             {items.map((items) => (
@@ -53,3 +61,29 @@ function Counter({ items }:
         </>
     )
 }
+
+function getElapsed(
+    start: Date,
+    now: Date
+) {            //DATE TODAY    -    SPECFIC DATE 
+    let years = now.getFullYear() - start.getFullYear();
+    let months = now.getMonth() - start.getMonth();
+    let days = now.getDate() - start.getDate();
+
+    if (days < 0) {
+        months--;
+        days += new Date(now.getFullYear(), now.getMonth(), 0).getDate();
+    }
+
+    if (months < 0) {
+        years--;
+        months += 12;
+    }
+
+    return {
+        years: Math.max(years, 0),
+        months: Math.max(months, 0),
+        days: Math.max(days, 0),
+    };
+}
+
