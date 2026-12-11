@@ -3,11 +3,14 @@ import HomePicture from "@/public/assets/images/home.webp"
 import TitleCard from "@/src/components/ui/title-card"
 import { FaHeart } from "react-icons/fa";
 
+// NOTE: The HomePage must not be scrollable when it is launched unless the user presses the READ OUR STORY button
+// NOTE: HomeVectors is still initial, might discard
+
 
 export default function HomePage() {
     return (
         <>
-            <HomeVectors />
+            {/* <HomeVectors /> */} 
             <div className="flex w-full justify-between">
                 <div className="flex flex-col items-center justify-center">
                     <div className="ml-60">
@@ -37,7 +40,7 @@ export default function HomePage() {
 
                         <div className="group relative h-[63px] w-[285px] mt-20">
                             <div className="absolute inset-0 translate-y-2 rounded-lg bg-black/25 transition-transform duration-200 group-hover:translate-y-2" />
-                            <button className="relative z-10 flex h-full w-full items-center justify-center rounded-lg bg-primary text-xl text-soft-pink font-dm-sans transition-transform duration-200 group-hover:-translate-y-1">
+                            <button className="relative z-10 flex h-full w-full items-center justify-center rounded-lg bg-primary text-xl text-soft-pink font-dm-sans font-medium transition-all duration-200 group-hover:-translate-y-1 duration-200 hover:bg-secondary">
                                 Read Our Story <FaHeart className="ml-2" />
                             </button>
                         </div>
