@@ -7,7 +7,7 @@ import { FaHeart } from "react-icons/fa";
 export default function AboutPage() {
     return (
         <>
-            <div className="px-60 py-20 flex items-center justify-center">
+            <div className="px-50 py-20 flex items-center justify-center">
                 <div>
                     <div>
                         <div className="flex">
@@ -26,10 +26,10 @@ export default function AboutPage() {
                                 </div>
                             </div>
                             <div className="ml-10">
-                                <div className="font-bricolage font-bold text-primary text-6xl">
+                                <div className="font-bricolage font-bold text-primary text-5xl">
                                     How We Met
                                 </div>
-                                <p className="font-dm-sans text-primary mt-8 text-xl">
+                                <p className="font-dm-sans text-primary mt-8 text-lg">
                                     Our story began at Ateneo de Davao University, where we often crossed paths during our first year without knowing each other. We would occasionally exchange glances, never realizing that these little encounters would eventually mean something more. In September 2025, fate brought us together on the same jeepney. A curious glance led her to notice his name on his phone, and out of curiosity, she quietly searched for it. What seemed like an ordinary commute became one of the first memorable moments of our story.
                                     <br />
                                     <br />
@@ -44,10 +44,10 @@ export default function AboutPage() {
                     <div className="mt-30">
                         <div className="flex">
                             <div className="mr-10 gap-2">
-                                <div className="font-bricolage font-bold text-primary text-6xl">
+                                <div className="font-bricolage font-bold text-primary text-5xl">
                                     About Us
                                 </div>
-                                <p className="font-dm-sans text-primary mt-8 text-xl">
+                                <p className="font-dm-sans text-primary mt-8 text-lg">
                                     We, Joseph James Pungyan (Jawie) and Sofia Paris Arrieta (Pawie), have been together since February 9, 2026. Since then, we have continued our journey side by side, celebrating every little moment and achievement along the way. Through challenges and struggles, we remain each other&apos;s source of support, helping one another grow and face whatever comes our way. Together, we look forward to exploring what the world has to offer and finding new reasons to make each other happy every day.
                                     <br />
                                     <br />

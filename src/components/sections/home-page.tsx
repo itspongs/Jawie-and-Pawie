@@ -13,34 +13,34 @@ export default function HomePage() {
             {/* <HomeVectors /> */} 
             <div className="flex w-full justify-between">
                 <div className="flex flex-col items-center justify-center">
-                    <div className="ml-60">
+                    <div className="ml-50">
                         <div className="mb-20">
-                            <div className="font-bricolage font-bold text-primary text-xl tracking-[0.25em] mb-5">
+                            <div className="font-bricolage font-bold text-primary text-lg tracking-[0.25em] mb-5">
                                 PRESENTING
                             </div>
                             <div>
-                                <TitleCard />
+                                <TitleCard/>
                             </div>
                         </div>
 
                         <div className="my-10">
-                            <div className="text-primary font-dm-sans text-2xl mb-5">
+                            <div className="text-primary font-dm-sans text-xl mb-5">
                                 A keepsake of our journey, tracing every chapter from the<br />
                                 moment it all began to the love we hold today. Each <br />
                                 memory is a small piece of the story we are still writing <br />
                                 together
                             </div>
                             <div className="flex flex-row text-primary my-5">
-                                <div className="font-dm-sans text-2xl">Together since</div>
-                                <div className="font-cormorant text-3xl font-bold ml-2 -mt-1">
+                                <div className="font-dm-sans text-xl">Together since</div>
+                                <div className="font-cormorant text-2xl font-bold ml-2 -mt-1">
                                     February 9, 2026
                                 </div>
                             </div>
                         </div>
 
-                        <div className="group relative h-[63px] w-[285px] mt-20">
+                        <div className="group relative h-[60px] w-[250px] mt-20">
                             <div className="absolute inset-0 translate-y-2 rounded-lg bg-black/25 transition-transform duration-200 group-hover:translate-y-2" />
-                            <button className="relative z-10 flex h-full w-full items-center justify-center rounded-lg bg-primary text-xl text-soft-pink font-dm-sans font-medium transition-all duration-200 group-hover:-translate-y-1 duration-200 hover:bg-secondary">
+                            <button className="relative z-10 flex h-full w-full items-center justify-center rounded-lg bg-primary text-lg text-soft-pink font-dm-sans font-medium transition-all duration-200 group-hover:-translate-y-1 duration-200 hover:bg-secondary">
                                 Read Our Story <FaHeart className="ml-2" />
                             </button>
                         </div>
@@ -51,7 +51,7 @@ export default function HomePage() {
                     <Image
                         src={HomePicture}
                         alt="Home Picture"
-                        height={1053}
+                        height={937}
                         quality={100}
                     />
                 </div>

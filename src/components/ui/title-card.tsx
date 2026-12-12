@@ -4,7 +4,7 @@ export default function TitleCard() {
     return (
         <>
         <div>
-            <div className="">
+            <div>
                 <div className="mb-10 flex text-9xl font-bold font-dancing drop-shadow-[0_2px_4px_rgba(217,102,127,0.4)]">
                     <div className="text-jawie-maroon">
                         Jawie
