@@ -1,4 +1,6 @@
 import { FaChevronLeft, FaChevronRight } from "react-icons/fa"
+import MonthlyCarousel from "../ui/monthly-carousel"
+import { monthlyContents } from "@/src/data/monthly"
 
 export default function MonthlyPage(){
     return (
@@ -14,18 +16,11 @@ export default function MonthlyPage(){
                     </button>
                 </div>
                 <div>
-                    <div className="flex gap-10 mx-3">
-                        <button className="bg-pink rounded-xl text-primary text-2xl p-2">February 2026</button>
-                        <button>March 2026</button>
-                        <button>April 2026</button>
-                        <button>May 2026</button>
-                        <button>June 2026</button>
-                        <button>July 2026</button>
-                        <button>August 2026</button>
-                        <button>September 2026</button>
-                        <button>October 2026</button>
-                        <button>November 2026</button>
-                        <button>December 2026</button>
+                    <div className="flex w-full shrink-0 gap-4 px-10">
+                        <MonthlyCarousel 
+                            key={i}
+                            mo
+                        />   
                     </div>
                 </div>
                 <div>
