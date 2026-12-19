@@ -38,7 +38,9 @@ function Counter() {
     const items = [
         { label: "Year", value: elapsed.years },
         { label: "Months", value: elapsed.months },
-        { label: "Days", value: elapsed.days }
+        { label: "Days", value: elapsed.days },
+        { label: "Hours", value: 10},
+        { label: "Minutes", value: 10}
     ]
     return (
         <>
