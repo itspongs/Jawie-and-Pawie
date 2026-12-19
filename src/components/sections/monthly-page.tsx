@@ -38,20 +38,20 @@ export default function MonthlyPage() {
                         </div>
                         <div className="flex-col flex-1">
                             <div className="text-right">
-                                <h1 className="font-bricolage font-bold text-primary text-4xl">
-                                    Set Month 67
+                                <h1 className="font-bricolage font-bold text-primary text-5xl">
+                                    February 2026
                                 </h1>
-                                <h2 className="text-primary font-dm-sans text-xl mb-5">
+                                <h2 className="text-primary font-dm-sans text-xl my-5">
                                     Lorem Ipsum Type Shi Placeholders
                                 </h2>    
                             </div>
                             
-                            <div className="w-[720px] h-auto bg-main-background ml-5">
-                                <div className="p-10">
+                            <div className="w-[720px] h-auto bg-main-background ml-5 shadow-[5px_5px_5px_rgba(0,0,0,0.2)]">
+                                <div className="px-12 py-15">
                                     <h1 className="font-caveat text-2xl text-primary font-bold">
                                         Header
                                     </h1>
-                                    <p className="font-caveat text-xl text-primary ">
+                                    <p className="font-caveat text-xl text-primary">
                                         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
                                         <br />
                                         <br />
